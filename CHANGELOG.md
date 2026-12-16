@@ -2,6 +2,12 @@
 
 All notable changes to this plugin are documented here.
 
+## 3.0.1
+
+### Fixed
+
+- Homebridge no longer reports the plugin as incompatible with Node.js 26. All Node.js 26 releases are now supported, matching the range Homebridge itself supports.
+
 ## 3.0.0
 
 **This release changes the configuration format. Your existing configuration will not be picked up until you migrate it.**

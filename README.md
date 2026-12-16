@@ -6,7 +6,7 @@ Uses the [`bosch-xmpp`](https://github.com/robertklep/bosch-xmpp) module under t
 
 ## Requirements
 
-* Node.js 22.12.0 or later
+* Node.js 22 (22.12.0 or later), 24 or 26
 * Homebridge v1.6.0 or later, including Homebridge v2
 
 ## Installation
