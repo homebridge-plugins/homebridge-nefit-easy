@@ -12,7 +12,7 @@ jobs:
     strategy:
       matrix:
         # the Node.js versions to build on
-        node-version: [22.x, 24.x]
+        node-version: [22.x, 24.x, 26.x]
 
     steps:
       - uses: actions/checkout@v7
@@ -24,6 +24,12 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Test
+        run: npm test
 
   eslint:
     uses: homebridge/.github/.github/workflows/eslint.yml@latest
